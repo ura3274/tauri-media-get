@@ -1,0 +1,25 @@
+.listblock{
+    display:flex;
+    align-items: center;
+    margin: 10px;
+}
+.block{
+    margin: 10px;
+    overflow: hidden;
+    
+}
+
+.listrow{
+    height: auto;
+    display:flex;
+    flex-wrap: nowrap;
+    border: 2px solid black;
+    overflow: hidden;
+    
+}
+.arrow{
+    transform: scaleX(2);
+    opacity: 1;
+    cursor: pointer;
+    z-index: 0;
+}

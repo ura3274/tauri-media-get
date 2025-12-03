@@ -1,0 +1,15 @@
+.list {
+  position: relative;
+  height: 400px;
+  overflow-y: auto;
+  border: 1px solid #aaa;
+}
+
+.item {
+  position: absolute;
+  left: 0;
+  right: 0;
+  padding: 10px;
+  background: #eee;
+  border-bottom: 1px solid #ddd;
+}

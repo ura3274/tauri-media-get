@@ -1,0 +1,33 @@
+.railswitch {
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-color: grey;
+    height: 25px;
+    width: 50px;
+    border: 2px solid black;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.thumbswitch {
+    position: absolute;
+    background-color: white;
+    height: 90%;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    border: 2px solid black;
+    left: 0%;
+    transform: translateX(0%);
+    transition: left 0.3s ease, transform 0.3s ease;
+}
+
+.railgreen{
+    background-color: #24c8db;
+}
+
+.inactive{
+    pointer-events: none;
+    opacity: 0.4;
+    cursor: default;
+}

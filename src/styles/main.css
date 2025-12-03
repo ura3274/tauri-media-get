@@ -1,0 +1,18 @@
+.container {
+  margin: 0;
+  height: 100dvh;
+}
+.container *{
+  margin: 0;
+}
+
+.banner{
+  background-color: #396cd8;
+}
+
+.list{
+  height: 95dvh;
+  overflow-y:auto;
+}
+
+
